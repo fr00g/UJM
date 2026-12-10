@@ -6,6 +6,41 @@
         "0": "stick",
         "1": "sweetberryjamsicle"
       }
+    },
+    "chorus": {
+      "name": "chorus",
+      "map": {
+        "0": "stick",
+        "1": "chorusjamsicle"
+      }
+    },
+    "carrot": {
+      "name": "carrot",
+      "map": {
+        "0": "stick",
+        "1": "carrotjamsicle"
+      }
+    },
+    "glowberry": {
+      "name": "glowberry",
+      "map": {
+        "0": "stick",
+        "1": "glowberryjamsicle"
+      }
+    },
+    "apple": {
+      "name": "apple",
+      "map": {
+        "0": "stick",
+        "1": "applejamsicle"
+      }
+    },
+    "gold": {
+      "name": "gold",
+      "map": {
+        "0": "stick",
+        "1": "goldjamsicle"
+      }
     }
   }
 }

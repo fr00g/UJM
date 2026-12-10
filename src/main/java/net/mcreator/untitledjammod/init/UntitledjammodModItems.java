@@ -27,6 +27,7 @@ public class UntitledjammodModItems {
 	public static final DeferredItem<Item> GLOW_BERRY_JAMSICLE;
 	public static final DeferredItem<Item> SWEET_BERRY_JAMSICLE;
 	public static final DeferredItem<Item> FROSTBITE_APPLE_JAMSICLE;
+	public static final DeferredItem<Item> GOLD_JAMSICLE;
 	static {
 		APPLE_JAM = register("apple_jam", AppleJamItem::new);
 		JAM_JAR = register("jam_jar", JamJarItem::new);
@@ -40,6 +41,7 @@ public class UntitledjammodModItems {
 		GLOW_BERRY_JAMSICLE = register("glow_berry_jamsicle", GlowBerryJamsicleItem::new);
 		SWEET_BERRY_JAMSICLE = register("sweet_berry_jamsicle", SweetBerryJamsicleItem::new);
 		FROSTBITE_APPLE_JAMSICLE = register("frostbite_apple_jamsicle", FrostbiteAppleJamsicleItem::new);
+		GOLD_JAMSICLE = register("gold_jamsicle", GoldJamsicleItem::new);
 	}
 
 	// Start of user code block custom items

@@ -543,9 +543,10 @@
       "registry_name": "apple_jamsicle",
       "metadata": {
         "files": [
+          "src/main/resources/assets/untitledjammod/models/item/apple_jamsicle_gui.json",
           "src/main/java/net/mcreator/untitledjammod/item/AppleJamsicleItem.java",
-          "src/main/resources/assets/untitledjammod/items/apple_jamsicle.json",
-          "src/main/resources/assets/untitledjammod/models/item/apple_jamsicle.json"
+          "src/main/resources/assets/untitledjammod/models/item/apple_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/items/apple_jamsicle.json"
         ]
       },
       "path": "~/Jamsicles"
@@ -558,9 +559,10 @@
       "registry_name": "carrot_jamsicle",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/models/item/carrot_jamsicle.json",
           "src/main/resources/assets/untitledjammod/items/carrot_jamsicle.json",
-          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamsicleItem.java"
+          "src/main/resources/assets/untitledjammod/models/item/carrot_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/carrot_jamsicle_gui.json"
         ]
       },
       "path": "~/Jamsicles"
@@ -573,6 +575,7 @@
       "registry_name": "chorus_jamsicle",
       "metadata": {
         "files": [
+          "src/main/resources/assets/untitledjammod/models/item/chorus_jamsicle_gui.json",
           "src/main/resources/assets/untitledjammod/items/chorus_jamsicle.json",
           "src/main/java/net/mcreator/untitledjammod/item/ChorusJamsicleItem.java",
           "src/main/resources/assets/untitledjammod/models/item/chorus_jamsicle.json"
@@ -588,9 +591,10 @@
       "registry_name": "glow_berry_jamsicle",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/models/item/glow_berry_jamsicle.json",
           "src/main/resources/assets/untitledjammod/items/glow_berry_jamsicle.json",
-          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamsicleItem.java"
+          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/glow_berry_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/glow_berry_jamsicle_gui.json"
         ]
       },
       "path": "~/Jamsicles"
@@ -771,6 +775,22 @@
         ]
       },
       "path": "~/Jamsicles"
+    },
+    {
+      "name": "GoldJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gold_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/GoldJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/items/gold_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/gold_jamsicle_gui.json",
+          "src/main/resources/assets/untitledjammod/models/item/gold_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
     }
   ],
   "variable_elements": [
@@ -804,7 +824,8 @@
       "item.untitledjammod.glow_berry_jamsicle": "Glow Berry Jamsicle",
       "item.untitledjammod.sweet_berry_jamsicle": "Sweet Berry Jamsicle",
       "item.untitledjammod.frostbite_apple_jamsicle": "Apple Jamsicle",
-      "effect.untitledjammod.brain_freeze": "Brain Freeze"
+      "effect.untitledjammod.brain_freeze": "Brain Freeze",
+      "item.untitledjammod.gold_jamsicle": "Gold Jamsicle"
     }
   },
   "metadata": {

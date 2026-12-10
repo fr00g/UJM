@@ -2,10 +2,10 @@
   "_fv": 89,
   "_type": "item",
   "definition": {
-    "renderType": 0,
+    "renderType": 1,
     "texture": "carrotjamsicle",
-    "customModelName": "Normal",
-    "guiTexture": "",
+    "customModelName": "sweetberryjamsicle:carrot",
+    "guiTexture": "carrotjamsicle",
     "customProperties": {},
     "states": [],
     "animations": [],
