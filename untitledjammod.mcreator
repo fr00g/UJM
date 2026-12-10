@@ -603,9 +603,10 @@
       "registry_name": "sweet_berry_jamsicle",
       "metadata": {
         "files": [
+          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jamsicle.json",
           "src/main/resources/assets/untitledjammod/items/sweet_berry_jamsicle.json",
-          "src/main/java/net/mcreator/untitledjammod/item/SweetBerryJamsicleItem.java",
-          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jamsicle.json"
+          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jamsicle_gui.json",
+          "src/main/java/net/mcreator/untitledjammod/item/SweetBerryJamsicleItem.java"
         ]
       },
       "path": "~/Jamsicles"
@@ -636,7 +637,7 @@
           "src/main/java/net/mcreator/untitledjammod/potion/BrainFreezeMobEffect.java"
         ]
       },
-      "path": "~/Jamsicles"
+      "path": "~/Effects"
     },
     {
       "name": "AppleJamsiclePlayerFinishesUsingItem",
@@ -812,11 +813,11 @@
       "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModBlocks.java",
       "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModBlockEntities.java",
       "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModItems.java",
-      "src/main/java/net/mcreator/untitledjammod/network/UntitledjammodModVariables.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/untitledjammod/UntitledjammodMod.java",
-      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModTabs.java",
-      "src/main/resources/pack.mcmeta"
+      "src/main/java/net/mcreator/untitledjammod/network/UntitledjammodModVariables.java"
     ]
   },
   "foldersRoot": {
@@ -832,6 +833,10 @@
       },
       {
         "name": "Golden Items",
+        "children": []
+      },
+      {
+        "name": "Effects",
         "children": []
       }
     ]

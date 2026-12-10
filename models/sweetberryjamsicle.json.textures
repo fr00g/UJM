@@ -1,0 +1,11 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "stick",
+        "1": "sweetberryjamsicle"
+      }
+    }
+  }
+}

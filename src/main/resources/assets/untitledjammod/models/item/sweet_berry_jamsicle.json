@@ -1,6 +1,8 @@
 {
-  "parent": "item/generated",
+  "parent": "untitledjammod:custom/sweetberryjamsicle",
   "textures": {
-    "layer0": "untitledjammod:item/sweetberryjamsicle"
+    "0": "untitledjammod:block/stick",
+    "1": "untitledjammod:block/sweetberryjamsicle",
+    "particle": "untitledjammod:item/sweetberryjamsicle"
   }
 }

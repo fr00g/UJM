@@ -1,0 +1,542 @@
+{
+  "format_version": "1.21.11",
+  "credit": "Made with Blockbench",
+  "elements": [
+    {
+      "from": [
+        5.5,
+        0,
+        2
+      ],
+      "to": [
+        10.5,
+        2,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          0,
+          2
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            11,
+            5,
+            13
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            8,
+            7,
+            10
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6,
+            11,
+            11,
+            13
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            8,
+            8,
+            15,
+            10
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            5,
+            7
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6,
+            0,
+            11,
+            7
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "stick",
+      "from": [
+        4.6,
+        0.5,
+        6
+      ],
+      "to": [
+        5.6,
+        1.5,
+        9
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.85,
+          1,
+          4.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            10,
+            5,
+            11
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5,
+            10,
+            6,
+            13
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5,
+            12,
+            6,
+            13
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5,
+            10,
+            6,
+            13
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            5,
+            10,
+            6,
+            13
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            5,
+            13,
+            6,
+            10
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "stick",
+      "from": [
+        3.6,
+        0.5,
+        7
+      ],
+      "to": [
+        4.6,
+        1.5,
+        10
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.85,
+          1,
+          4.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            11,
+            4,
+            12
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            4,
+            11,
+            5,
+            14
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            4,
+            13,
+            5,
+            14
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4,
+            11,
+            5,
+            14
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            4,
+            11,
+            5,
+            14
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4,
+            14,
+            5,
+            11
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "stick",
+      "from": [
+        2.6,
+        0.5,
+        8
+      ],
+      "to": [
+        3.6,
+        1.5,
+        11
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.85,
+          1,
+          4.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4,
+            12,
+            3,
+            13
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3,
+            12,
+            4,
+            15
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3,
+            14,
+            4,
+            15
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            3,
+            12,
+            4,
+            15
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            3,
+            12,
+            4,
+            15
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            3,
+            15,
+            4,
+            12
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "stick",
+      "from": [
+        1.6,
+        0.5,
+        9
+      ],
+      "to": [
+        2.6,
+        1.5,
+        11
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.85,
+          1,
+          4.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            13,
+            2,
+            14
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            2,
+            13,
+            3,
+            15
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            2,
+            14,
+            3,
+            15
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            2,
+            13,
+            3,
+            15
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            2,
+            13,
+            3,
+            15
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            2,
+            15,
+            3,
+            13
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        90,
+        0,
+        90
+      ],
+      "translation": [
+        -7,
+        1.5,
+        2
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        90,
+        0,
+        90
+      ],
+      "translation": [
+        -7,
+        1.5,
+        2
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        67,
+        30,
+        -90
+      ],
+      "translation": [
+        3.5,
+        7,
+        0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        67,
+        30,
+        -90
+      ],
+      "translation": [
+        3.5,
+        7,
+        0
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        6,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        129,
+        41,
+        -1
+      ],
+      "translation": [
+        1.25,
+        -6.5,
+        0
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1.2
+      ]
+    },
+    "head": {
+      "rotation": [
+        -60,
+        -25,
+        25
+      ],
+      "translation": [
+        -5.75,
+        11,
+        -2.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.5,
+        19.5
+      ],
+      "scale": [
+        3,
+        3,
+        3
+      ]
+    },
+    "on_shelf": {
+      "rotation": [
+        90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -0.5,
+        19.5
+      ],
+      "scale": [
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "groups": [
+    0,
+    {
+      "name": "stick",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "scope": 0,
+      "color": 0,
+      "children": [
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}
