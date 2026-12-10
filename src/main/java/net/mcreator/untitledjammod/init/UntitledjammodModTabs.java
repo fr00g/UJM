@@ -21,8 +21,8 @@ public class UntitledjammodModTabs {
 	@SubscribeEvent
 	public static void buildTabContentsVanilla(BuildCreativeModeTabContentsEvent tabData) {
 		if (tabData.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS) {
-			tabData.accept(UntitledjammodModItems.APPLE_JAM.get());
 			tabData.accept(UntitledjammodModItems.JAM_JAR.get());
+			tabData.accept(UntitledjammodModItems.APPLE_JAM.get());
 			tabData.accept(UntitledjammodModItems.CARROT_JAM.get());
 			tabData.accept(UntitledjammodModItems.CHORUS_FRUIT_JAM.get());
 			tabData.accept(UntitledjammodModItems.SWEET_BERRY_JAM.get());
@@ -30,8 +30,9 @@ public class UntitledjammodModTabs {
 			tabData.accept(UntitledjammodModItems.APPLE_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.CARROT_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.CHORUS_JAMSICLE.get());
-			tabData.accept(UntitledjammodModItems.GLOW_BERRY_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.SWEET_BERRY_JAMSICLE.get());
+			tabData.accept(UntitledjammodModItems.GLOW_BERRY_JAMSICLE.get());
+			tabData.accept(UntitledjammodModItems.GOLD_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.FROSTBITE_APPLE_JAMSICLE.get());
 		}
 	}

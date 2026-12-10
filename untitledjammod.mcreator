@@ -8,12 +8,12 @@
       "registry_name": "apple_jam",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/models/item/apple_jam.json",
+          "src/main/resources/assets/untitledjammod/items/apple_jam.json",
           "src/main/java/net/mcreator/untitledjammod/item/AppleJamItem.java",
-          "src/main/resources/assets/untitledjammod/items/apple_jam.json"
+          "src/main/resources/assets/untitledjammod/models/item/apple_jam.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "JamJar",
@@ -23,12 +23,12 @@
       "registry_name": "jam_jar",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/untitledjammod/item/JamJarItem.java",
           "src/main/resources/assets/untitledjammod/models/item/jam_jar.json",
-          "src/main/resources/assets/untitledjammod/items/jam_jar.json"
+          "src/main/resources/assets/untitledjammod/items/jam_jar.json",
+          "src/main/java/net/mcreator/untitledjammod/item/JamJarItem.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "JamJarBlockOnTickUpdate",
@@ -63,7 +63,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/JamJarBlockOnTickUpdateProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "JamJarBlock",
@@ -74,13 +74,13 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/untitledjammod/block/entity/JamJarBlockBlockEntity.java",
-          "src/main/resources/data/untitledjammod/loot_table/blocks/jam_jar_block.json",
-          "src/main/resources/assets/untitledjammod/blockstates/jam_jar_block.json",
+          "src/main/resources/assets/untitledjammod/models/block/jam_jar_block.json",
           "src/main/java/net/mcreator/untitledjammod/block/JamJarBlockBlock.java",
-          "src/main/resources/assets/untitledjammod/models/block/jam_jar_block.json"
+          "src/main/resources/assets/untitledjammod/blockstates/jam_jar_block.json",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/jam_jar_block.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "JamJarRightclickedOnBlock",
@@ -115,7 +115,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/JamJarRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "AppleJamBlock",
@@ -125,14 +125,14 @@
       "registry_name": "apple_jam_block",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/untitledjammod/block/entity/AppleJamBlockBlockEntity.java",
+          "src/main/java/net/mcreator/untitledjammod/block/AppleJamBlockBlock.java",
           "src/main/resources/assets/untitledjammod/blockstates/apple_jam_block.json",
-          "src/main/resources/assets/untitledjammod/models/block/apple_jam_block.json",
           "src/main/resources/data/untitledjammod/loot_table/blocks/apple_jam_block.json",
-          "src/main/java/net/mcreator/untitledjammod/block/AppleJamBlockBlock.java"
+          "src/main/resources/assets/untitledjammod/models/block/apple_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/AppleJamBlockBlockEntity.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "CarrotJam",
@@ -142,12 +142,12 @@
       "registry_name": "carrot_jam",
       "metadata": {
         "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamItem.java",
           "src/main/resources/assets/untitledjammod/items/carrot_jam.json",
-          "src/main/resources/assets/untitledjammod/models/item/carrot_jam.json",
-          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamItem.java"
+          "src/main/resources/assets/untitledjammod/models/item/carrot_jam.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "AppleJamRightclickedOnBlock",
@@ -182,7 +182,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "CarrotJamBlock",
@@ -192,14 +192,14 @@
       "registry_name": "carrot_jam_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/models/block/carrot_jam_block.json",
-          "src/main/resources/assets/untitledjammod/blockstates/carrot_jam_block.json",
-          "src/main/resources/data/untitledjammod/loot_table/blocks/carrot_jam_block.json",
           "src/main/java/net/mcreator/untitledjammod/block/CarrotJamBlockBlock.java",
-          "src/main/java/net/mcreator/untitledjammod/block/entity/CarrotJamBlockBlockEntity.java"
+          "src/main/resources/data/untitledjammod/loot_table/blocks/carrot_jam_block.json",
+          "src/main/resources/assets/untitledjammod/blockstates/carrot_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/CarrotJamBlockBlockEntity.java",
+          "src/main/resources/assets/untitledjammod/models/block/carrot_jam_block.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "ChorusFruitJam",
@@ -210,11 +210,11 @@
       "metadata": {
         "files": [
           "src/main/java/net/mcreator/untitledjammod/item/ChorusFruitJamItem.java",
-          "src/main/resources/assets/untitledjammod/items/chorus_fruit_jam.json",
-          "src/main/resources/assets/untitledjammod/models/item/chorus_fruit_jam.json"
+          "src/main/resources/assets/untitledjammod/models/item/chorus_fruit_jam.json",
+          "src/main/resources/assets/untitledjammod/items/chorus_fruit_jam.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "CarrotJamRightclickedOnBlock",
@@ -249,7 +249,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/CarrotJamRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "ChorusFruitJamBlock",
@@ -259,14 +259,14 @@
       "registry_name": "chorus_fruit_jam_block",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/untitledjammod/block/ChorusFruitJamBlockBlock.java",
+          "src/main/resources/assets/untitledjammod/models/block/chorus_fruit_jam_block.json",
           "src/main/resources/data/untitledjammod/loot_table/blocks/chorus_fruit_jam_block.json",
           "src/main/resources/assets/untitledjammod/blockstates/chorus_fruit_jam_block.json",
           "src/main/java/net/mcreator/untitledjammod/block/entity/ChorusFruitJamBlockBlockEntity.java",
-          "src/main/resources/assets/untitledjammod/models/block/chorus_fruit_jam_block.json"
+          "src/main/java/net/mcreator/untitledjammod/block/ChorusFruitJamBlockBlock.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "JamJarBlockBlockValidPlacementCondition",
@@ -298,7 +298,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/JamJarBlockBlockValidPlacementConditionProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "SweetBerryJam",
@@ -308,12 +308,12 @@
       "registry_name": "sweet_berry_jam",
       "metadata": {
         "files": [
+          "src/main/resources/assets/untitledjammod/items/sweet_berry_jam.json",
           "src/main/java/net/mcreator/untitledjammod/item/SweetBerryJamItem.java",
-          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jam.json",
-          "src/main/resources/assets/untitledjammod/items/sweet_berry_jam.json"
+          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jam.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "ChorusJamRightclickedOnBlock",
@@ -348,7 +348,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/ChorusJamRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "SweetBerryJamBlock",
@@ -358,14 +358,14 @@
       "registry_name": "sweet_berry_jam_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/models/block/sweet_berry_jam_block.json",
-          "src/main/java/net/mcreator/untitledjammod/block/entity/SweetBerryJamBlockBlockEntity.java",
           "src/main/java/net/mcreator/untitledjammod/block/SweetBerryJamBlockBlock.java",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/SweetBerryJamBlockBlockEntity.java",
+          "src/main/resources/assets/untitledjammod/models/block/sweet_berry_jam_block.json",
           "src/main/resources/data/untitledjammod/loot_table/blocks/sweet_berry_jam_block.json",
           "src/main/resources/assets/untitledjammod/blockstates/sweet_berry_jam_block.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "GlowBerryJam",
@@ -375,12 +375,12 @@
       "registry_name": "glow_berry_jam",
       "metadata": {
         "files": [
-          "src/main/resources/assets/untitledjammod/items/glow_berry_jam.json",
+          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamItem.java",
           "src/main/resources/assets/untitledjammod/models/item/glow_berry_jam.json",
-          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamItem.java"
+          "src/main/resources/assets/untitledjammod/items/glow_berry_jam.json"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Item"
     },
     {
       "name": "SweetJamRightclickedOnBlock",
@@ -415,7 +415,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/SweetJamRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "GlowBerryJamBlock",
@@ -425,14 +425,14 @@
       "registry_name": "glow_berry_jam_block",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/untitledjammod/block/entity/GlowBerryJamBlockBlockEntity.java",
-          "src/main/resources/assets/untitledjammod/blockstates/glow_berry_jam_block.json",
           "src/main/resources/data/untitledjammod/loot_table/blocks/glow_berry_jam_block.json",
           "src/main/java/net/mcreator/untitledjammod/block/GlowBerryJamBlockBlock.java",
-          "src/main/resources/assets/untitledjammod/models/block/glow_berry_jam_block.json"
+          "src/main/resources/assets/untitledjammod/blockstates/glow_berry_jam_block.json",
+          "src/main/resources/assets/untitledjammod/models/block/glow_berry_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/GlowBerryJamBlockBlockEntity.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Block"
     },
     {
       "name": "GlowJamRightclickedOnBlock",
@@ -467,7 +467,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/GlowJamRightclickedOnBlockProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "AppleJamRightclicked",
@@ -502,7 +502,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamRightclickedProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "AppleJamBlockOnTickUpdate",
@@ -533,7 +533,7 @@
           "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamBlockOnTickUpdateProcedure.java"
         ]
       },
-      "path": "~/Jams"
+      "path": "~/Jams/Procedures"
     },
     {
       "name": "AppleJamsicle",
@@ -803,7 +803,23 @@
   ],
   "sound_elements": [],
   "tag_elements": {},
-  "tab_element_order": {},
+  "tab_element_order": {
+    "FOOD": [
+      "JamJar",
+      "AppleJam",
+      "CarrotJam",
+      "ChorusFruitJam",
+      "SweetBerryJam",
+      "GlowBerryJam",
+      "AppleJamsicle",
+      "CarrotJamsicle",
+      "ChorusJamsicle",
+      "SweetBerryJamsicle",
+      "GlowBerryJamsicle",
+      "GoldJamsicle",
+      "FrostbiteAppleJamsicle"
+    ]
+  },
   "language_map": {
     "en_us": {
       "item.untitledjammod.apple_jam": "Apple Jam",
@@ -846,7 +862,20 @@
     "children": [
       {
         "name": "Jams",
-        "children": []
+        "children": [
+          {
+            "name": "Item",
+            "children": []
+          },
+          {
+            "name": "Block",
+            "children": []
+          },
+          {
+            "name": "Procedures",
+            "children": []
+          }
+        ]
       },
       {
         "name": "Jamsicles",
