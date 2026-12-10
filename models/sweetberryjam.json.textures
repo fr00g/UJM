@@ -1,0 +1,46 @@
+{
+  "mappings": {
+    "default": {
+      "name": "default",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_56"
+      }
+    },
+    "chorus": {
+      "name": "chorus",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_57"
+      }
+    },
+    "apple": {
+      "name": "apple",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_58"
+      }
+    },
+    "glow": {
+      "name": "glow",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_59"
+      }
+    },
+    "sweet": {
+      "name": "sweet",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_60"
+      }
+    },
+    "gold": {
+      "name": "gold",
+      "map": {
+        "0": "jar",
+        "2": "pixil-frame-0_61"
+      }
+    }
+  }
+}

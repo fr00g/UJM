@@ -1,0 +1,855 @@
+{
+  "mod_elements": [
+    {
+      "name": "AppleJam",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jam",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/item/apple_jam.json",
+          "src/main/java/net/mcreator/untitledjammod/item/AppleJamItem.java",
+          "src/main/resources/assets/untitledjammod/items/apple_jam.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "JamJar",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/JamJarItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/jam_jar.json",
+          "src/main/resources/assets/untitledjammod/items/jam_jar.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "JamJarBlockOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar_block_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/JamJarBlockOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "JamJarBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/block/entity/JamJarBlockBlockEntity.java",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/jam_jar_block.json",
+          "src/main/resources/assets/untitledjammod/blockstates/jam_jar_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/JamJarBlockBlock.java",
+          "src/main/resources/assets/untitledjammod/models/block/jam_jar_block.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "JamJarRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/JamJarRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "AppleJamBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jam_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/block/entity/AppleJamBlockBlockEntity.java",
+          "src/main/resources/assets/untitledjammod/blockstates/apple_jam_block.json",
+          "src/main/resources/assets/untitledjammod/models/block/apple_jam_block.json",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/apple_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/AppleJamBlockBlock.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "CarrotJam",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carrot_jam",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/carrot_jam.json",
+          "src/main/resources/assets/untitledjammod/models/item/carrot_jam.json",
+          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamItem.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "AppleJamRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jam_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "CarrotJamBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carrot_jam_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/block/carrot_jam_block.json",
+          "src/main/resources/assets/untitledjammod/blockstates/carrot_jam_block.json",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/carrot_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/CarrotJamBlockBlock.java",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/CarrotJamBlockBlockEntity.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "ChorusFruitJam",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fruit_jam",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/ChorusFruitJamItem.java",
+          "src/main/resources/assets/untitledjammod/items/chorus_fruit_jam.json",
+          "src/main/resources/assets/untitledjammod/models/item/chorus_fruit_jam.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "CarrotJamRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carrot_jam_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/CarrotJamRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "ChorusFruitJamBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_fruit_jam_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/block/ChorusFruitJamBlockBlock.java",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/chorus_fruit_jam_block.json",
+          "src/main/resources/assets/untitledjammod/blockstates/chorus_fruit_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/ChorusFruitJamBlockBlockEntity.java",
+          "src/main/resources/assets/untitledjammod/models/block/chorus_fruit_jam_block.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "JamJarBlockBlockValidPlacementCondition",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "jam_jar_block_block_valid_placement_condition",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/JamJarBlockBlockValidPlacementConditionProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "SweetBerryJam",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sweet_berry_jam",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/SweetBerryJamItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jam.json",
+          "src/main/resources/assets/untitledjammod/items/sweet_berry_jam.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "ChorusJamRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_jam_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/ChorusJamRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "SweetBerryJamBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sweet_berry_jam_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/block/sweet_berry_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/entity/SweetBerryJamBlockBlockEntity.java",
+          "src/main/java/net/mcreator/untitledjammod/block/SweetBerryJamBlockBlock.java",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/sweet_berry_jam_block.json",
+          "src/main/resources/assets/untitledjammod/blockstates/sweet_berry_jam_block.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "GlowBerryJam",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glow_berry_jam",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/glow_berry_jam.json",
+          "src/main/resources/assets/untitledjammod/models/item/glow_berry_jam.json",
+          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamItem.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "SweetJamRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sweet_jam_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/SweetJamRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "GlowBerryJamBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glow_berry_jam_block",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/block/entity/GlowBerryJamBlockBlockEntity.java",
+          "src/main/resources/assets/untitledjammod/blockstates/glow_berry_jam_block.json",
+          "src/main/resources/data/untitledjammod/loot_table/blocks/glow_berry_jam_block.json",
+          "src/main/java/net/mcreator/untitledjammod/block/GlowBerryJamBlockBlock.java",
+          "src/main/resources/assets/untitledjammod/models/block/glow_berry_jam_block.json"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "GlowJamRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glow_jam_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/GlowJamRightclickedOnBlockProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "AppleJamRightclicked",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jam_rightclicked",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamRightclickedProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "AppleJamBlockOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jam_block_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamBlockOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/Jams"
+    },
+    {
+      "name": "AppleJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/AppleJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/items/apple_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/apple_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "CarrotJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carrot_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/item/carrot_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/items/carrot_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/CarrotJamsicleItem.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "ChorusJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/chorus_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/ChorusJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/chorus_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "GlowBerryJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glow_berry_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/item/glow_berry_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/items/glow_berry_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/GlowBerryJamsicleItem.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "SweetBerryJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sweet_berry_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/sweet_berry_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/SweetBerryJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/sweet_berry_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "FrostbiteAppleJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_apple_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/frostbite_apple_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteAppleJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_apple_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "BrainFreeze",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brain_freeze",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/potion/BrainFreezeMobEffect.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "AppleJamsiclePlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "apple_jamsicle_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/AppleJamsiclePlayerFinishesUsingItemProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "BrainFreezeBuff",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "brain_freeze_buff",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/BrainFreezeBuffProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "CarrotJamsiclePlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carrot_jamsicle_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/CarrotJamsiclePlayerFinishesUsingItemProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "ChorusJamsiclePlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorus_jamsicle_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/ChorusJamsiclePlayerFinishesUsingItemProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "Chorustick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorustick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/ChorustickProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "Chorustickdown",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chorustickdown",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/ChorustickdownProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "GlowJamsiclePlayerFinishesUsingItem",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glow_jamsicle_player_finishes_using_item",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/procedures/GlowJamsiclePlayerFinishesUsingItemProcedure.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    }
+  ],
+  "variable_elements": [
+    {
+      "name": "chorus_timer",
+      "type": "number",
+      "scope": "player_lifetime",
+      "value": "0"
+    }
+  ],
+  "sound_elements": [],
+  "tag_elements": {},
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.untitledjammod.apple_jam": "Apple Jam",
+      "item.untitledjammod.jam_jar": "Jam Jar",
+      "item.untitledjammod.jam_jar_block": "Jam Jar",
+      "item.untitledjammod.apple_jam_block": "Apple Jam Jar",
+      "item.untitledjammod.carrot_jam": "Carrot Jam",
+      "item.untitledjammod.carrot_jam_block": "Carrot Jam Jar",
+      "item.untitledjammod.chorus_fruit_jam": "Chorus Fruit Jam",
+      "item.untitledjammod.chorus_fruit_jam_block": "Chorus Fruit Jam Jar",
+      "item.untitledjammod.sweet_berry_jam": "Sweet Berry Jam",
+      "item.untitledjammod.sweet_berry_jam_block": "Sweet Berry Jam Jar",
+      "item.untitledjammod.glow_berry_jam": "Sweet Berry Jam",
+      "item.untitledjammod.glow_berry_jam_block": "Glow Berry Jam Jar",
+      "item.untitledjammod.apple_jamsicle": "Apple Jamsicle",
+      "item.untitledjammod.carrot_jamsicle": "Carrot Jamsicle",
+      "item.untitledjammod.chorus_jamsicle": "Chorus Fruit Jamsicle",
+      "item.untitledjammod.glow_berry_jamsicle": "Glow Berry Jamsicle",
+      "item.untitledjammod.sweet_berry_jamsicle": "Sweet Berry Jamsicle",
+      "item.untitledjammod.frostbite_apple_jamsicle": "Apple Jamsicle",
+      "effect.untitledjammod.brain_freeze": "Brain Freeze"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModMobEffects.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModBlocks.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModBlockEntities.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModItems.java",
+      "src/main/java/net/mcreator/untitledjammod/network/UntitledjammodModVariables.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/untitledjammod/UntitledjammodMod.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModTabs.java",
+      "src/main/resources/pack.mcmeta"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Jams",
+        "children": []
+      },
+      {
+        "name": "Jamsicles",
+        "children": []
+      },
+      {
+        "name": "Golden Items",
+        "children": []
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "untitledjammod",
+    "modName": "UntitledJamMod",
+    "version": "1.0.0",
+    "author": "MCreator",
+    "websiteURL": "https://mcreator.net",
+    "license": "Not specified",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-26.1.2",
+    "modElementsPackage": "net.mcreator.untitledjammod"
+  },
+  "mcreatorVersion": 202600233518
+}

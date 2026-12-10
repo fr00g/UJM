@@ -1,0 +1,25 @@
+{
+  "_fv": 89,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Brain Freeze",
+    "icon": "ice",
+    "color": {
+      "value": -10450006,
+      "falpha": 0.0
+    },
+    "onAddedSound": "block.glass.break",
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "MOVEMENT_SPEED",
+        "amount": -0.1,
+        "operation": "ADD_MULTIPLIED_BASE"
+      }
+    ]
+  }
+}

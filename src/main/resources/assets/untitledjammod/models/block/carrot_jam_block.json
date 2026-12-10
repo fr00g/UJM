@@ -1,0 +1,9 @@
+{
+  "parent": "untitledjammod:custom/sweetberryjam",
+  "textures": {
+    "all": "untitledjammod:block/pixil-frame-0_56",
+    "particle": "untitledjammod:block/pixil-frame-0_56",
+    "0": "untitledjammod:block/jar",
+    "2": "untitledjammod:block/pixil-frame-0_56"
+  }
+}
