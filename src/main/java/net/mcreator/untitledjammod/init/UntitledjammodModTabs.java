@@ -34,6 +34,8 @@ public class UntitledjammodModTabs {
 			tabData.accept(UntitledjammodModItems.GLOW_BERRY_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.GOLD_JAMSICLE.get());
 			tabData.accept(UntitledjammodModItems.FROSTBITE_APPLE_JAMSICLE.get());
+			tabData.accept(UntitledjammodModItems.GOLDEN_SWEET_BERRY.get());
+			tabData.accept(UntitledjammodModItems.GOLDEN_CHORUS_FRUIT.get());
 		}
 	}
 }
