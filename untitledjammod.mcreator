@@ -623,8 +623,8 @@
       "registry_name": "frostbite_apple_jamsicle",
       "metadata": {
         "files": [
-          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteAppleJamsicleItem.java",
           "src/main/resources/assets/untitledjammod/items/frostbite_apple_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteAppleJamsicleItem.java",
           "src/main/resources/assets/untitledjammod/models/item/frostbite_apple_jamsicle.json"
         ]
       },
@@ -840,6 +840,86 @@
         ]
       },
       "path": "~/Golden Items"
+    },
+    {
+      "name": "FrostbiteCarrotJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_carrot_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteCarrotJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/items/frostbite_carrot_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_carrot_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_carrot_jamsicle_gui.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "FrostbiteChorusJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_chorus_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/items/frostbite_chorus_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_chorus_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_chorus_jamsicle_gui.json",
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteChorusJamsicleItem.java"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "FrostbiteGlowBerryJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_glow_berry_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteGlowBerryJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/items/frostbite_glow_berry_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_glow_berry_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_glow_berry_jamsicle_gui.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "FrostbiteSweetBerryJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_sweet_berry_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_sweet_berry_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/items/frostbite_sweet_berry_jamsicle.json",
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteSweetBerryJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_sweet_berry_jamsicle_gui.json"
+        ]
+      },
+      "path": "~/Jamsicles"
+    },
+    {
+      "name": "FrostbiteGoldJamsicle",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "frostbite_gold_jamsicle",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/untitledjammod/item/FrostbiteGoldJamsicleItem.java",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_gold_jamsicle_gui.json",
+          "src/main/resources/assets/untitledjammod/items/frostbite_gold_jamsicle.json",
+          "src/main/resources/assets/untitledjammod/models/item/frostbite_gold_jamsicle.json"
+        ]
+      },
+      "path": "~/Jamsicles"
     }
   ],
   "variable_elements": [
@@ -868,7 +948,12 @@
       "GoldJamsicle",
       "FrostbiteAppleJamsicle",
       "GoldenSweetBerry",
-      "GoldenChorusFruit"
+      "GoldenChorusFruit",
+      "FrostbiteCarrotJamsicle",
+      "FrostbiteChorusJamsicle",
+      "FrostbiteGlowBerryJamsicle",
+      "FrostbiteSweetBerryJamsicle",
+      "FrostbiteGoldJamsicle"
     ]
   },
   "language_map": {
@@ -894,7 +979,12 @@
       "effect.untitledjammod.brain_freeze": "Brain Freeze",
       "item.untitledjammod.gold_jamsicle": "Gold Jamsicle",
       "item.untitledjammod.golden_chorus_fruit": "Golden Chorus Fruit",
-      "item.untitledjammod.golden_sweet_berry": "Golden Sweet Berry"
+      "item.untitledjammod.golden_sweet_berry": "Golden Sweet Berry",
+      "item.untitledjammod.frostbite_carrot_jamsicle": "Frostbite Carrot Jamsicle",
+      "item.untitledjammod.frostbite_chorus_jamsicle": "Frostbite Chorus Fruit Jamsicle",
+      "item.untitledjammod.frostbite_glow_berry_jamsicle": "Frostbite Glow Berry Jamsicle",
+      "item.untitledjammod.frostbite_sweet_berry_jamsicle": "Frostbite Sweet Berry Jamsicle",
+      "item.untitledjammod.frostbite_gold_jamsicle": "Frostbite Gold Jamsicle"
     }
   },
   "metadata": {
@@ -904,10 +994,10 @@
       "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModBlockEntities.java",
       "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModItems.java",
       "src/main/resources/pack.mcmeta",
-      "src/main/java/net/mcreator/untitledjammod/network/UntitledjammodModVariables.java",
+      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModTabs.java",
       "src/main/resources/META-INF/neoforge.mods.toml",
       "src/main/java/net/mcreator/untitledjammod/UntitledjammodMod.java",
-      "src/main/java/net/mcreator/untitledjammod/init/UntitledjammodModTabs.java"
+      "src/main/java/net/mcreator/untitledjammod/network/UntitledjammodModVariables.java"
     ]
   },
   "foldersRoot": {

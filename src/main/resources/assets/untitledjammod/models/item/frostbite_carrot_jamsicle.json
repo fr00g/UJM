@@ -1,0 +1,8 @@
+{
+  "parent": "untitledjammod:custom/sweetberryjamsicle",
+  "textures": {
+    "0": "untitledjammod:block/stick",
+    "1": "untitledjammod:block/carrotjamsicle",
+    "particle": "untitledjammod:item/untitled-pixel-art4x_6"
+  }
+}

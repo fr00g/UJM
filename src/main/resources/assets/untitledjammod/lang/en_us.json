@@ -20,5 +20,10 @@
   "effect.untitledjammod.brain_freeze": "Brain Freeze",
   "item.untitledjammod.gold_jamsicle": "Gold Jamsicle",
   "item.untitledjammod.golden_chorus_fruit": "Golden Chorus Fruit",
-  "item.untitledjammod.golden_sweet_berry": "Golden Sweet Berry"
+  "item.untitledjammod.golden_sweet_berry": "Golden Sweet Berry",
+  "item.untitledjammod.frostbite_carrot_jamsicle": "Frostbite Carrot Jamsicle",
+  "item.untitledjammod.frostbite_chorus_jamsicle": "Frostbite Chorus Fruit Jamsicle",
+  "item.untitledjammod.frostbite_glow_berry_jamsicle": "Frostbite Glow Berry Jamsicle",
+  "item.untitledjammod.frostbite_sweet_berry_jamsicle": "Frostbite Sweet Berry Jamsicle",
+  "item.untitledjammod.frostbite_gold_jamsicle": "Frostbite Gold Jamsicle"
 }
